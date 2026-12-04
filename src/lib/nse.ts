@@ -1,7 +1,7 @@
 // NSE India API helper - Server-side only
 // Scrapes option chain data from NSE India
 
-const NSE_BASE_URL = "https://www.nseindia.com";
+const NSE_BASE_URL = "https://nseindia.in";
 
 // option-chain-contract-info returns only metadata (expiry dates + strike prices)
 const CONTRACT_INFO_URL = `${NSE_BASE_URL}/api/option-chain-contract-info?symbol=`;
@@ -12,15 +12,18 @@ const OC_V3_URL = `${NSE_BASE_URL}/api/option-chain-v3?type=Indices&symbol=`;
 
 const NSE_HEADERS: Record<string, string> = {
   "User-Agent":
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
   Accept: "application/json, text/plain, */*",
   "Accept-Language": "en-US,en;q=0.9",
   "Accept-Encoding": "gzip, deflate, br",
   Connection: "keep-alive",
   "X-Requested-With": "XMLHttpRequest",
-  "sec-ch-ua": '"Google Chrome";v="131", "Chromium";v="131", "Not_A Brand";v="24"',
+  "sec-ch-ua": '"Chromium";v="158", "Google Chrome";v="158", "Not:A-Brand";v="99"',
   "sec-ch-ua-mobile": "?0",
   "sec-ch-ua-platform": '"Windows"',
+  "sec-ch-ua-platform-version": '"15.0.0"',
+  "sec-ch-ua-arch": '"x86"',
+  "sec-ch-ua-bitness": '"64"',
   "Sec-Fetch-Dest": "empty",
   "Sec-Fetch-Mode": "cors",
   "Sec-Fetch-Site": "same-origin",
